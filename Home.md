@@ -1,9 +1,9 @@
 # Fast Shopping an online shopping website
 
 ## Introduction
--This is an online shopping website for selling 'Bag' and 'scarf'.
--Customer must register then can log in to website and buy something.
--Admin can ('Add', 'Delete' and 'Update') products, ('Add', 'Delete' and 'Update') shippers and ('Manage') orders.
+- This is an online shopping website for selling 'Bag' and 'scarf'.
+- Customer must register then can log in to website and buy something.
+- Admin can ('Add', 'Delete' and 'Update') products, ('Add', 'Delete' and 'Update') shippers and ('Manage') orders.
 
 ## How to run the Fast Shopping website: 
 
